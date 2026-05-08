@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+>
+
+<title>TecMarket</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+<meta
+name="theme-color"
+content="#00a651"
+>
+
+<script defer src="app.js"></script>
+
+</head>
+
+<!-- LOGIN -->
+
+<section
+class="login-screen"
+id="loginScreen"
+>
+
+<div class="login-box">
+
+<h1>
+🎓 TecMarket
+</h1>
+
+<p>
+Inicia sesión con tu cuenta TecMilenio
+</p>
+
+<input
+type="email"
+id="email"
+placeholder="Correo institucional"
+>
+
+<input
+type="password"
+id="password"
+placeholder="Contraseña"
+>
+
+<button id="loginBtn">
+Iniciar sesión
+</button>
+
+</div>
+
+</section>
+
+<!-- APP -->
+
+<div
+id="appContainer"
+class="hidden"
+>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="left-nav">
+
+<button
+id="menuBtn"
+class="menu-btn"
+>
+☰
+</button>
+
+<div class="logo">
+🎓 TecMarket
+</div>
+
+</div>
+
+<div class="nav-actions">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Buscar apuntes..."
+>
+
+<select id="careerFilter">
+
+<option value="Todos">
+Todas las carreras
+</option>
+
+</select>
+
+<button id="darkModeBtn">
+🌙
+</button>
+
+<button id="cartBtn">
+📥 <span id="cartCount">0</span>
+</button>
+
+</div>
+
+</nav>
+
+<!-- SIDEBAR -->
+
+<div
+class="sidebar hidden"
+id="sidebar"
+>
+
+<h2>
+Menú
+</h2>
+
+<button
+class="sidebar-item"
+id="homeBtn"
+>
+🏠 Inicio
+</button>
+
+<button
+class="sidebar-item"
+id="accountBtn"
+>
+👤 Mi cuenta
+</button>
+
+<button
+class="sidebar-item"
+id="downloadsBtn"
+>
+📥 Descargas
+</button>
+
+<button
+class="sidebar-item"
+id="historyBtn"
+>
+🕒 Historial
+</button>
+
+<button
+class="sidebar-item"
+id="savedBtn"
+>
+⭐ Guardados
+</button>
+
+<button
+class="sidebar-item"
+id="settingsBtn"
+>
+⚙ Configuración
+</button>
+
+<button
+class="sidebar-item logout-btn"
+id="logoutBtn"
+>
+🚪 Cerrar sesión
+</button>
+
+</div>
+
+<!-- HERO -->
+
+<section
+class="hero"
+id="heroSection"
+>
+
+<h1>
+Comparte y descarga apuntes universitarios
+</h1>
+
+<p>
+PDFs, documentos Word,
+presentaciones y tareas
+organizadas por carrera.
+</p>
+
+<button id="uploadOpenBtn">
+Subir archivo
+</button>
+
+</section>
+
+<!-- MAIN -->
+
+<div id="mainContent">
+
+<main id="productsContainer">
+
+</main>
+
+</div>
+
+<!-- DYNAMIC PAGES -->
+
+<div
+id="dynamicPage"
+class="dynamic-page hidden"
+>
+
+<h2 id="pageTitle">
+Página
+</h2>
+
+<div id="pageContent">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MODAL -->
+
+<div
+class="modal hidden"
+id="uploadModal"
+>
+
+<div class="modal-content">
+
+<span
+class="close-modal"
+id="closeModal"
+>
+✖
+</span>
+
+<h2>
+Subir documento
+</h2>
+
+<input
+type="text"
+id="titleInput"
+placeholder="Título"
+>
+
+<select id="careerSelect">
+
+</select>
+
+<select id="typeSelect">
+
+<option value="PDF">
+PDF
+</option>
+
+<option value="WORD">
+WORD
+</option>
+
+<option value="PNG">
+PNG
+</option>
+
+</select>
+
+<textarea
+placeholder="Descripción"
+></textarea>
+
+<input
+type="file"
+id="fileInput"
+>
+
+<button id="uploadBtn">
+Publicar documento
+</button>
+
+</div>
+
+</div>
+
+<!-- QUICK DOWNLOADS -->
+
+<div
+class="cart-panel hidden"
+id="cartPanel"
+>
+
+<h2>
+Descargas rápidas
+</h2>
+
+<div id="cartItems">
+
+</div>
+
+<button id="checkoutBtn">
+Descargar archivos
+</button>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "TecMarket",
+  "short_name": "TecMarket",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#004b87",
+  "theme_color": "#00a651",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
